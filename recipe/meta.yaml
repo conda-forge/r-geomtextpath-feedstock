@@ -3,7 +3,7 @@
 
 package:
   name: r-geomtextpath
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c5f44eb7a7954e5b34356bbf2eabdb9c87cbdbc63ab7347b369148a8c818108c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
